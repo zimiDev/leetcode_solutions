@@ -7,32 +7,26 @@ Solutions are automatically synced to GitHub using **LeetHub v3**.
 ---
 
 ## 🛠️ Tech Stack & Topics
-- **Languages:** Python / Go / C++ *(o'zingiz yechayotgan tillarni qoldiring)*
+- **Language:** Python
 - **Focus Areas:** Arrays, Hash Tables, Two Pointers, Sliding Window, Trees, Dynamic Programming, Graphs.
 
 ---
 
 ## 📊 Progress & Stats
 
-![LeetCode Stats](https://leetcode-stats-api.herokuapp.com/zimi_dev) 
+[View progress on LeetCode](https://leetcode.com/u/zimi_dev/) 
 
 
 ---
 
 ## 📂 Repository Structure
 
-The solutions are automatically structured by difficulty and problem name:
+Solutions are synced into numbered problem folders at the repository root. The topic index below links to their statements and implementations.
 
-```text
-├── Easy/
-│   ├── 0001-two-sum/
-│   │   ├── README.md
-│   │   └── 0001-two-sum.py
-├── Medium/
-│   ├── 0003-longest-substring-without-repeating-characters/
-│   │   ├── README.md
-│   │   └── 0003-longest-substring-without-repeating-characters.py
-└── Hard/
+### Two solutions worth reading
+
+- [Two Sum](0001-two-sum/0001-two-sum.py): store each seen value's index and look up its complement before inserting the current value. Expected `O(n)` time and `O(n)` extra space.
+- [Move Zeroes](0283-move-zeroes/0283-move-zeroes.py): compact nonzero values in encounter order, then fill the remaining slots with zeroes. `O(n)` time and `O(1)` extra space.
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
