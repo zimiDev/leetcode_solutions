@@ -14,7 +14,7 @@ Solutions are automatically synced to GitHub using **LeetHub v3**.
 
 ## 📊 Progress & Stats
 
-[View progress on LeetCode](https://leetcode.com/u/zimi_dev/) 
+[View progress on LeetCode](https://leetcode.com/u/zimidev/) · [Developer portfolio and live stats](https://zimi.uz/#profiles) 
 
 
 ---
