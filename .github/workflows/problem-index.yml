@@ -1,0 +1,28 @@
+name: Unique LeetCode problem index
+on:
+  push:
+    branches: [main]
+    paths: ['README.md', 'scripts/build_problem_index.py', 'scripts/test_problem_index.py', '.github/workflows/problem-index.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: problem-index
+  cancel-in-progress: false
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m unittest discover -s scripts -v
+      - run: python scripts/build_problem_index.py
+      - name: Publish only changed generated index
+        run: |
+          git add docs/problem-index.md
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh unique problem index"
+          git pull --rebase
+          git push

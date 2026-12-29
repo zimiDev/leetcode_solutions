@@ -28,6 +28,11 @@ Solutions are synced into numbered problem folders at the repository root. The t
 - [Two Sum](0001-two-sum/0001-two-sum.py): store each seen value's index and look up its complement before inserting the current value. Expected `O(n)` time and `O(n)` extra space.
 - [Move Zeroes](0283-move-zeroes/0283-move-zeroes.py): compact nonzero values in encounter order, then fill the remaining slots with zeroes. `O(n)` time and `O(1)` extra space.
 
+**[Unique problem index — one row per synced problem](docs/problem-index.md)**. The automatically generated topic index below is preserved for LeetHub synchronization; problems can belong to multiple topics.
+
+<details>
+<summary>Browse original topic index</summary>
+
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Array
@@ -140,3 +145,5 @@ Solutions are synced into numbered problem folders at the repository root. The t
 | [0100-same-tree](https://github.com/zimiDev/leetcode_solutions/tree/main/0100-same-tree/) | Easy |
 | [0112-path-sum](https://github.com/zimiDev/leetcode_solutions/tree/main/0112-path-sum/) | Easy |
 <!---LeetCode Topics End-->
+
+</details>
