@@ -151,3 +151,7 @@ Solutions are synced into numbered problem folders at the repository root. The t
 <!---LeetCode Topics End-->
 
 </details>
+
+## Professional upgrade 2.0
+
+The separate property suite verifies valid Two Sum indices, stable Move Zeroes ordering, and reversal with generated or varied inputs. Fixed seeds make the tests reproducible. This is local evidence for several algorithm invariants, not a claim of complete online judge coverage. Synced solution files remain untouched.
