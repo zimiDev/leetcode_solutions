@@ -19,6 +19,10 @@ Solutions are automatically synced to GitHub using **LeetHub v3**.
 
 ---
 
+## Local regression suite
+
+Run `python -m unittest discover -s scripts -v` to test the index generator and 19 synced solutions using independent cases. The harness supplies LeetCode-style imports and tree nodes; it is not a substitute for the full judge. The auto-synced solution files remain unchanged.
+
 ## 📂 Repository Structure
 
 Solutions are synced into numbered problem folders at the repository root. The topic index below links to their statements and implementations.
